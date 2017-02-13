@@ -1,1 +1,1 @@
-# Get-EncryptedPwd
+get encrypted pwd
