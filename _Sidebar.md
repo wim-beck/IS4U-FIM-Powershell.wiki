@@ -13,7 +13,8 @@
  * [Set-WmiPermission](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/Set-WmiPermission)<br />
  * [Start-Is4uFimSchedule](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/Start-Is4uFimSchedule)<br />
 * [IS4U.FIMPortal](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/IS4U.FIMPortal)<br />
- * [Filter Scope](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/Filter-scope)<br />
+ * [Filter Scope](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/Filter-Scope)<br />
  * [Group](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/Group)<br />
  * [MPR](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/MPR)<br />
+ * [Navigation Bar](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/Navigation-Bar<br />
 
