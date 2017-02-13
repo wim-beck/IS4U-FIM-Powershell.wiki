@@ -12,11 +12,17 @@ The IS4U FIM module contains general FIM functions. An overview of these functio
 
 ### IS4U FIM Portal
 
-### IS4U FIM Portal Rcdc
+The IS4U FIM Portal module contains functions for FIM Portal management. An overview of these functions can be consulted on the [IS4U FIM Portal module page](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/IS4U-FIM-Portal).
+
+### IS4U FIM Portal RCDC
+
+The IS4U FIM Portal RCDC module contains functions for RCDC management. An overview of these functions can be consulted on the [IS4U FIM Portal RCDC module page](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/IS4U-FIM-Portal-RCDC).
 
 ### IS4U FIM Portal Schema
 
+The IS4U FIM Portal Schema module contains functions for FIM Portal schema management. An overview of these functions can be consulted on the [IS4U FIM Portal Schema module page](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/IS4U-FIM-Portal-Schema).
+
 ### IS4U FIM Portal SSPR
 
-
+The IS4U FIM Portal SSPR module contains functions for SSPR management. An overview of these functions can be consulted on the [IS4U FIM Portal SSPR module page](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/IS4U-FIM-Portal-SSPR).
 
