@@ -4,7 +4,7 @@
  * [Add-TypeAccelerators](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/Add-TypeAccelerators)<br />
  * [Get-EncryptedPwd](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/Get-EncryptedPwd)<br />
  * [Install-DllInGac](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/Install-DllInGac)<br />
- * [Test-Port(https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/Test-Port)<br />
+ * [Test-Port](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/Test-Port)<br />
 * [IS4U.FIM](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/IS4U.FIM)<br />
  * [Get-FimStatus](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/Get-FimStatus)<br />
  * [Get-Sid](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/Get-Sid)<br />
