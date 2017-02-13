@@ -1,6 +1,6 @@
 Welcome to the IS4U-FIM-Powershell wiki!
 
-This project provides several PowerShell modules for FIM/MIM management. All modules use the FIMPowershell module from [CodePlex](https://fimpowershellmodule.codeplex.com/)
+This project provides several PowerShell modules for FIM/MIM management. All modules use the [FimPowerShell module from CodePlex](https://fimpowershellmodule.codeplex.com/).
 
 ### IS4U
 
