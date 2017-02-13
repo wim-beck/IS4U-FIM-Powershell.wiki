@@ -17,4 +17,5 @@
  * [Group](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/Group)<br />
  * [MPR](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/MPR)<br />
  * [Navigation Bar](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/Navigation-Bar)<br />
+ * [Set Functions](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/Set-Functions)<br />
 
