@@ -14,4 +14,4 @@ This project provides several PowerShell modules for FIM/MIM management. All mod
 
 # Contributing to IS4U FIM PowerShell
 
-For details on how you can contribute, please check CONTRIBUTING.md
+For details on how you can contribute, please check [CONTRIBUTING.md](https://github.com/wim-beck/IS4U-FIM-Powershell/blob/master/CONTRIBUTING.md).
