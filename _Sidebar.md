@@ -17,5 +17,9 @@
  * [Group Functions](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/Group-Functions)<br />
  * [MPR Functions](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/MPR-Functions)<br />
  * [Navigation Bar Functions](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/Navigation-Bar-Functions)<br />
+ * [Search Scope Functions](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/Search-Scope-Functions)<br />
  * [Set Functions](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/Set-Functions)<br />
+ * [Synchronization Filter Functions](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/Synchronization-Filter-Functions)<br />
+ * [Workflow Functions](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/Workflow-Functions)<br />
+
 
