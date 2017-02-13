@@ -14,7 +14,7 @@
  * [Start-Is4uFimSchedule](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/Start-Is4uFimSchedule)<br />
 * [IS4U FIMPortal](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/IS4U-FIMPortal)<br />
  * [Filter Scope Functions](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/Filter-Scope-Functions)<br />
- * [General Functions](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/General-Functions)<br />
+ * [General Portal Functions](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/General-Portal-Functions)<br />
  * [Group Functions](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/Group-Functions)<br />
  * [MPR Functions](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/MPR-Functions)<br />
  * [Navigation Bar Functions](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/Navigation-Bar-Functions)<br />
@@ -23,11 +23,5 @@
  * [Synchronization Filter Functions](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/Synchronization-Filter-Functions)<br />
  * [Workflow Functions](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/Workflow-Functions)<br />
 * [IS4U FIMPortal Rcdc](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/IS4U-FIMPortal-Rcdc)<br />
- * [Add-ElementToRcdc](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/Add-ElementToRcdc)<br />
- * [Get-DefaultRcdc](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/Get-DefaultRcdc)<br />
+ * [General Portal Functions](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/General-Portal-Functions)<br />
  * [Get Rcdc Controls](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/Get-Rcdc-Controls)<br />
- * [New-Rcdc](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/New-Rcdc)<br />
- * [Remove-Rcdc](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/Remove-Rcdc)<br />
- * [Test-RcdcConfiguration](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/Test-RcdcConfiguration)<br />
- * [Update-Rcdc](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/Update-Rcdc)<br />
-
