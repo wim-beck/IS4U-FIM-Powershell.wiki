@@ -1,4 +1,4 @@
-# Synopsis
+# Description
 Add type accelerators for an assembly. Add a class name from this assembly to check if the accelerators already exist.
 
 # Parameters
