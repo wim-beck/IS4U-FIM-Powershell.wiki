@@ -16,5 +16,5 @@
  * [Filter Scope](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/Filter-Scope)<br />
  * [Group](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/Group)<br />
  * [MPR](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/MPR)<br />
- * [Navigation Bar](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/Navigation-Bar<br />
+ * [Navigation Bar](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/Navigation-Bar)<br />
 
