@@ -14,6 +14,7 @@
  * [Start-Is4uFimSchedule](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/Start-Is4uFimSchedule)<br />
 * [IS4U FIMPortal](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/IS4U-FIMPortal)<br />
  * [Filter Scope Functions](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/Filter-Scope-Functions)<br />
+ * [General Functions](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/General-Functions)<br />
  * [Group Functions](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/Group-Functions)<br />
  * [MPR Functions](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/MPR-Functions)<br />
  * [Navigation Bar Functions](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/Navigation-Bar-Functions)<br />
