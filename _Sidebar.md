@@ -23,5 +23,5 @@
  * [Synchronization Filter Functions](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/Synchronization-Filter-Functions)<br />
  * [Workflow Functions](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/Workflow-Functions)<br />
 * [IS4U FIMPortal Rcdc](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/IS4U-FIMPortal-Rcdc)<br />
- * [General Portal Functions](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/General-Portal-Functions)<br />
+ * [General Rcdc Functions](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/General-Rcdc-Functions)<br />
  * [Get Rcdc Controls](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/Get-Rcdc-Controls)<br />
