@@ -4,6 +4,8 @@ This project provides several PowerShell modules for FIM/MIM management. All mod
 
 ### IS4U
 
+The IS4U module contains some general functions used in one or more of the other modules. An overview of these functions can be consulted on the [IS4U module page](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/IS4U).
+
 ### IS4U FIM
 
 ### IS4U FIM Portal
