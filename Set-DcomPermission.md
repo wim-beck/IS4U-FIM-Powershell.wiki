@@ -1,9 +1,9 @@
 # Description
-Sets the Dcom permissions required for FIM SSPR.
-Written by Brad Turner (bturner@ensynch.com)
-Blog: http://www.identitychaos.com
-Inspired by Karl Mitschke's post:
-http://unlockpowershell.wordpress.com/2009/11/20/script-remote-dcom-wmi-access-for-a-domain-user/
+Sets the Dcom permissions required for FIM SSPR.<br />
+Written by Brad Turner (bturner@ensynch.com)<br />
+Blog: http://www.identitychaos.com<br />
+Inspired by Karl Mitschke's post:<br />
+http://unlockpowershell.wordpress.com/2009/11/20/script-remote-dcom-wmi-access-for-a-domain-user
 
 
 # Parameters
