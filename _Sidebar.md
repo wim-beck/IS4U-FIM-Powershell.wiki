@@ -15,3 +15,9 @@
 * [IS4U FIMPortal Rcdc](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/IS4U-FIMPortal-Rcdc)<br />
  * [General Rcdc Functions](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/General-Rcdc-Functions)<br />
  * [Get Rcdc Controls](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/Get-Rcdc-Controls)<br />
+* [IS4U FIMPortal Schema](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/IS4U-FIMPortal-Schema)<br />
+ * [Attribute Functions](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/Attribute-Functions)<br />
+ * [Binding Functions](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/Binding-Functions)<br />
+ * [General Schema Functions](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/General-Schema-Functions)<br />
+ * [Object Functions](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/Object-Functions)<br />
+
