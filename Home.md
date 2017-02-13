@@ -10,7 +10,7 @@ This project provides several PowerShell modules for FIM/MIM management. All mod
 * [IS4U FIM Portal](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/IS4U-FIM-Portal) - functions for FIM Portal management
 * [IS4U FIM Portal RCDC](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/IS4U-FIM-Portal-RCDC) - functions for RCDC management
 * [IS4U FIM Portal Schema](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/IS4U-FIM-Portal-Schema) - functions for FIM Portal schema management
-* [IS4U FIM Portal SSPR module page](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/IS4U-FIM-Portal-SSPR) - functions for SSPR management
+* [IS4U FIM Portal SSPR](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/IS4U-FIM-Portal-SSPR) - functions for SSPR management
 
 # Contributing to IS4U FIM PowerShell
 
