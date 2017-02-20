@@ -1,12 +1,31 @@
-# Description
+# Synopsis
 Test if a given port is open for connections on a server.
+# Syntax
+
+Test-Port [-Server] <String> [-Port] <String> [<CommonParameters>]
+
+
+
+# Description
+
+Test if a given port is open for connections on a server.
+
+
 
 # Parameters
 ## Server
-Server to be contacted.
-
+Type | String
+Required | true
+Position | 1
+Default value | 
+Accept pipeline input | false
 ## Port
-Port to be tested.
+Type | String
+Required | true
+Position | 2
+Default value | 
+Accept pipeline input | false
+
 
 # Examples
 Test-Port "127.0.0.1" "389"
