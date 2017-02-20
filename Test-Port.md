@@ -2,7 +2,7 @@
 Test if a given port is open for connections on a server.
 # Syntax
 
-Test-Port [-Server] <String> [-Port] <String> [<CommonParameters>]
+`Test-Port [-Server] <String> [-Port] <String> [<CommonParameters>]`
 
 
 
