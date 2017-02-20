@@ -19,6 +19,7 @@ Default value |
 Accept pipeline input | false
 ## Class
 Name of the class to check for existing accelerators
+
 Property | Value
 --- | ---
 Type | String
