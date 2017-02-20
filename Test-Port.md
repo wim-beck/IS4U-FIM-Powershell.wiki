@@ -14,7 +14,6 @@ Test if a given port is open for connections on a server.
 
 # Parameters
 ## Server
-Property | Value
 --- | ---
 Type | String
 Required | true
