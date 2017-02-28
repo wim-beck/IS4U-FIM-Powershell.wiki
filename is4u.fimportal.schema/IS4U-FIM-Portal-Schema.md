@@ -8,8 +8,7 @@
  * [Remove-Binding](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/Remove-Binding)<br />
  * [Update-Binding](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/Update-Binding)<br />
 * [General Schema Functions](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/General-Schema-Functions)<br />
-  * [Import-SchemaAttributesAndBindings](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/Import-SchemaAttributesAndB
-indings)<br />
+ * [Import-SchemaAttributesAndBindings](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/Import-SchemaAttributesAndBindings)<br />
  * [New-AttributeAndBinding](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/New-AttributeAndBinding)<br />
  * [Remove-AttributeAndBinding](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/Remove-AttributeAndBinding)<br />
 * [Object Functions](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/Object-Functions)<br />
