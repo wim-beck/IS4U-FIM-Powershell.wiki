@@ -1,5 +1,5 @@
-* [Get-FimStatus](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/Get-FimStatus)<br />
-* [Restart-ApplicationPool](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/Restart-ApplicationPool)<br />
-* [Set-DcomPermission](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/Set-DcomPermission)<br />
-* [Set-WmiPermission](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/Set-WmiPermission)<br />
-* [Start-Is4uFimSchedule](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki/Start-Is4uFimSchedule)<br />
+* [Get-FimStatus](Get-FimStatus)<br />
+* [Restart-ApplicationPool](Restart-ApplicationPool)<br />
+* [Set-DcomPermission](Set-DcomPermission)<br />
+* [Set-WmiPermission](Set-WmiPermission)<br />
+* [Start-Is4uFimSchedule](Start-Is4uFimSchedule)<br />
