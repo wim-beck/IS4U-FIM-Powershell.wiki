@@ -1,5 +1,5 @@
 # IS4U FIM PowerShell
-* [Home](https://github.com/wim-beck/IS4U-FIM-Powershell/wiki)<br />
+* [Home](home)<br />
 * [IS4U](IS4U)<br />
   * [Add-TypeAccelerators](Add-TypeAccelerators)<br />
   * [Get-EncryptedPwd](Get-EncryptedPwd)<br />
