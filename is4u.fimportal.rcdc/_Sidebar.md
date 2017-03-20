@@ -4,7 +4,7 @@
 * [IS4U FIM](IS4U-FIM)<br />
 * [IS4U FIM Portal](IS4U-FIM-Portal)<br />
 * [IS4U FIM Portal RCDC](IS4U-FIM-Portal-RCDC)<br />
- * [General RCDC Functions](General-RCDC-Functions)<br />
- * [Get RCDC Controls](Get-RCDC-Controls)<br />
+  * [General RCDC Functions](General-RCDC-Functions)<br />
+  * [Get RCDC Controls](Get-RCDC-Controls)<br />
 * [IS4U FIM Portal Schema](IS4U-FIM-Portal-Schema)<br />
 * [IS4U FIM Portal SSPR](IS4U-FIM-Portal-SSPR)<br />

@@ -6,6 +6,6 @@
 * [IS4U FIM Portal RCDC](IS4U-FIM-Portal-RCDC)<br />
 * [IS4U FIM Portal Schema](IS4U-FIM-Portal-Schema)<br />
 * [IS4U FIM Portal SSPR](IS4U-FIM-Portal-SSPR)<br />
- * [Enable-Sspr](Enable-Sspr)<br />
- * [Disable-Sspr](Disable-Sspr)<br />
- * [Install-LocalizedSspr](Install-LocalizedSspr)<br />
+  * [Enable-Sspr](Enable-Sspr)<br />
+  * [Disable-Sspr](Disable-Sspr)<br />
+  * [Install-LocalizedSspr](Install-LocalizedSspr)<br />
