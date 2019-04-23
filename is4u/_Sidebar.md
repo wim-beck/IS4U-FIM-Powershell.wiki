@@ -12,3 +12,4 @@
 * [IS4U FIM Portal RCDC](IS4U-FIM-Portal-RCDC)<br />
 * [IS4U FIM Portal Schema](IS4U-FIM-Portal-Schema)<br />
 * [IS4U FIM Portal SSPR](IS4U-FIM-Portal-SSPR)<br />
+* [IS4U FIM Portal Migrate](IS4U-FIM-Portal-Migrate)<br />

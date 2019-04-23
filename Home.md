@@ -11,6 +11,7 @@ This project provides several PowerShell modules for FIM/MIM management. All mod
 * [IS4U FIM Portal RCDC](IS4U-FIM-Portal-RCDC) - functions for RCDC management
 * [IS4U FIM Portal Schema](IS4U-FIM-Portal-Schema) - functions for FIM Portal schema management
 * [IS4U FIM Portal SSPR](IS4U-FIM-Portal-SSPR) - functions for SSPR management
+* [IS4U FIM Portal Migrate](IS4U-Fim-Portal-Migrate) - Functions for migrating configurations
 
 # Contributing to IS4U FIM PowerShell
 
